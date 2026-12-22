@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.lowspec.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "ParticleManagerMixin",
+    "EntityRenderDispatcherMixin",
+    "BlockEntityRenderDispatcherMixin",
+    "WorldRendererMixin",
+    "InGameHudMixin",
+    "InGameOverlayRendererMixin",
+    "MinecraftClientMixin",
+    "SpriteAtlasTextureMixin",
+    "GameOptionsScreenAccessor",
+    "EntityRendererMixin",
+    "SignBlockEntityRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

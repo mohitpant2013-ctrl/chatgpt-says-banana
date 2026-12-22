@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "lowspec",
+  "version": "0.6.0",
+  "name": "LowSpec",
+  "description": "CPU/render-load cuts for old PCs (no new OpenGL needed).",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.lowspec.LowSpec"] },
+  "mixins": ["lowspec.mixins.json"],
+  "depends": { "fabricloader": ">=0.11.0", "fabric": "*", "minecraft": "1.16.x", "java": ">=8" }
+}
